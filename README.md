@@ -17,7 +17,7 @@ The goal is to uncover hidden patterns and deliver insights that can drive **sma
 2. Explore trader performance metrics over time  
 3. Merge with sentiment index to find hidden patterns  
 4. Perform statistical analysis & hypothesis testing  
-5. Build predictive models to forecast performance outcomes  
+5. Build clustersto see if groups behave differently under different market sentiments. 
 6. Deliver actionable insights for trading strategies  
 
 ---
@@ -53,12 +53,7 @@ The goal is to uncover hidden patterns and deliver insights that can drive **sma
 - Hypothesis testing: performance under extreme Fear vs Greed  
 - Subgroup analysis (per coin, per trader)  
 
-### 5. Modeling
-- Binary classification: predict positive vs negative daily PnL  
-- Models: Logistic Regression, Random Forest, XGBoost  
-- Metrics: Accuracy, Precision/Recall, ROC-AUC  
-
-### 6. Insights
+### 5. Insights
 - Performance patterns under extreme market sentiment  
 - Strategy ideas (e.g., contrarian trading in “extreme fear” regimes)  
 - Trader behavior clusters and their sentiment sensitivity  
@@ -68,8 +63,7 @@ The goal is to uncover hidden patterns and deliver insights that can drive **sma
 ## 📈 Results (Highlights)
 - Weak direct correlations, but **non-linear/lagged relationships** emerge  
 - Traders show higher win rates during **extreme fear** conditions  
-- Contrarian strategies may benefit from low sentiment periods  
-- Machine learning models capture modest predictive power (~65% ROC-AUC baseline)  
+
 
 ---
 
@@ -79,5 +73,6 @@ Clone the repo and install dependencies:
 ```bash
 git clone https://github.com/<AyushiGupta9723>/trader-sentiment-analysis.git
 cd trader-sentiment-analysis
+
 
 
