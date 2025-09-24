@@ -79,4 +79,5 @@ Clone the repo and install dependencies:
 ```bash
 git clone https://github.com/<AyushiGupta9723>/trader-sentiment-analysis.git
 cd trader-sentiment-analysis
-pip install -r requirements.txt
+
+
